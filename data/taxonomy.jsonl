@@ -1,0 +1,114 @@
+{"_id": "cat:1", "categoria": null, "id_neps": 1, "n_exercicios": 606, "ordinal": null, "rotulo": "Programação Básica", "tipo": "categoria"}
+{"_id": "cat:2", "categoria": null, "id_neps": 2, "n_exercicios": 517, "ordinal": null, "rotulo": "Técnicas de Programação", "tipo": "categoria"}
+{"_id": "cat:3", "categoria": null, "id_neps": 3, "n_exercicios": 237, "ordinal": null, "rotulo": "Estruturas de Dados", "tipo": "categoria"}
+{"_id": "cat:4", "categoria": null, "id_neps": 4, "n_exercicios": 239, "ordinal": null, "rotulo": "Matemática Computacional", "tipo": "categoria"}
+{"_id": "cat:5", "categoria": null, "id_neps": 5, "n_exercicios": 267, "ordinal": null, "rotulo": "Grafos", "tipo": "categoria"}
+{"_id": "cat:6", "categoria": null, "id_neps": 6, "n_exercicios": 103, "ordinal": null, "rotulo": "Strings", "tipo": "categoria"}
+{"_id": "cat:7", "categoria": null, "id_neps": 7, "n_exercicios": 21, "ordinal": null, "rotulo": "Inteligência Artificial", "tipo": "categoria"}
+{"_id": "dif:easy", "categoria": null, "id_neps": null, "n_exercicios": null, "ordinal": 2, "rotulo": "Fácil", "tipo": "dificuldade"}
+{"_id": "dif:hard", "categoria": null, "id_neps": null, "n_exercicios": null, "ordinal": 4, "rotulo": "Difícil", "tipo": "dificuldade"}
+{"_id": "dif:medium", "categoria": null, "id_neps": null, "n_exercicios": null, "ordinal": 3, "rotulo": "Médio", "tipo": "dificuldade"}
+{"_id": "dif:very_easy", "categoria": null, "id_neps": null, "n_exercicios": null, "ordinal": 1, "rotulo": "Muito Fácil", "tipo": "dificuldade"}
+{"_id": "dif:very_hard", "categoria": null, "id_neps": null, "n_exercicios": null, "ordinal": 5, "rotulo": "Muito Difícil", "tipo": "dificuldade"}
+{"_id": "sub:100", "categoria": "Matemática Computacional", "id_neps": 100, "n_exercicios": 14, "ordinal": null, "rotulo": "Teoria dos Números: Exponenciação", "tipo": "assunto"}
+{"_id": "sub:101", "categoria": "Matemática Computacional", "id_neps": 101, "n_exercicios": 10, "ordinal": null, "rotulo": "Teoria dos Números: Fatorização", "tipo": "assunto"}
+{"_id": "sub:102", "categoria": "Matemática Computacional", "id_neps": 102, "n_exercicios": 5, "ordinal": null, "rotulo": "Algebra Linear", "tipo": "assunto"}
+{"_id": "sub:103", "categoria": "Matemática Computacional", "id_neps": 103, "n_exercicios": 1, "ordinal": null, "rotulo": "Permutação", "tipo": "assunto"}
+{"_id": "sub:104", "categoria": "Matemática Computacional", "id_neps": 104, "n_exercicios": 3, "ordinal": null, "rotulo": "Probabilidade", "tipo": "assunto"}
+{"_id": "sub:105", "categoria": "Matemática Computacional", "id_neps": 105, "n_exercicios": 9, "ordinal": null, "rotulo": "Princípio Fundamental da Contagem", "tipo": "assunto"}
+{"_id": "sub:106", "categoria": "Matemática Computacional", "id_neps": 106, "n_exercicios": 10, "ordinal": null, "rotulo": "Geometria: Distância Euclidiana", "tipo": "assunto"}
+{"_id": "sub:107", "categoria": "Matemática Computacional", "id_neps": 107, "n_exercicios": 11, "ordinal": null, "rotulo": "Geometria: Produto Escalar e Vetorial", "tipo": "assunto"}
+{"_id": "sub:108", "categoria": "Matemática Computacional", "id_neps": 108, "n_exercicios": 7, "ordinal": null, "rotulo": "Geometria: Área do Polígono", "tipo": "assunto"}
+{"_id": "sub:110", "categoria": "Matemática Computacional", "id_neps": 110, "n_exercicios": 4, "ordinal": null, "rotulo": "Geometria: Algoritmo Graham Scan", "tipo": "assunto"}
+{"_id": "sub:111", "categoria": "Matemática Computacional", "id_neps": 111, "n_exercicios": 3, "ordinal": null, "rotulo": "Geometria: Algoritmo Monotone Chain", "tipo": "assunto"}
+{"_id": "sub:112", "categoria": "Matemática Computacional", "id_neps": 112, "n_exercicios": 7, "ordinal": null, "rotulo": "Geometria: Algoritmo Line Sweep", "tipo": "assunto"}
+{"_id": "sub:113", "categoria": "Matemática Computacional", "id_neps": 113, "n_exercicios": 1, "ordinal": null, "rotulo": "Geometria: Área/Perímetro da União de Retângulos", "tipo": "assunto"}
+{"_id": "sub:116", "categoria": "Matemática Computacional", "id_neps": 116, "n_exercicios": 1, "ordinal": null, "rotulo": "Geometria: Ponto em um Polígono", "tipo": "assunto"}
+{"_id": "sub:117", "categoria": "Strings", "id_neps": 117, "n_exercicios": 4, "ordinal": null, "rotulo": "Palíndromo", "tipo": "assunto"}
+{"_id": "sub:118", "categoria": "Strings", "id_neps": 118, "n_exercicios": 5, "ordinal": null, "rotulo": "Substring Search: Algoritmo Knuth Morris Pratt (KMP)", "tipo": "assunto"}
+{"_id": "sub:120", "categoria": "Strings", "id_neps": 120, "n_exercicios": 1, "ordinal": null, "rotulo": "Array de Sufixos", "tipo": "assunto"}
+{"_id": "sub:121", "categoria": "Strings", "id_neps": 121, "n_exercicios": 2, "ordinal": null, "rotulo": "Árvore de Sufixos", "tipo": "assunto"}
+{"_id": "sub:122", "categoria": "Grafos", "id_neps": 122, "n_exercicios": 20, "ordinal": null, "rotulo": "Representação de Grafos", "tipo": "assunto"}
+{"_id": "sub:123", "categoria": "Grafos", "id_neps": 123, "n_exercicios": 49, "ordinal": null, "rotulo": "Busca em Largura", "tipo": "assunto"}
+{"_id": "sub:124", "categoria": "Grafos", "id_neps": 124, "n_exercicios": 65, "ordinal": null, "rotulo": "Busca em Profundidade", "tipo": "assunto"}
+{"_id": "sub:125", "categoria": "Grafos", "id_neps": 125, "n_exercicios": 8, "ordinal": null, "rotulo": "Componentes Fortemente Conexos", "tipo": "assunto"}
+{"_id": "sub:126", "categoria": "Grafos", "id_neps": 126, "n_exercicios": 2, "ordinal": null, "rotulo": "Pontos de Articulação e Pontes", "tipo": "assunto"}
+{"_id": "sub:127", "categoria": "Grafos", "id_neps": 127, "n_exercicios": 36, "ordinal": null, "rotulo": "Algoritmo de Dijkstra", "tipo": "assunto"}
+{"_id": "sub:128", "categoria": "Grafos", "id_neps": 128, "n_exercicios": 13, "ordinal": null, "rotulo": "Algoritmo Floyd Warshall", "tipo": "assunto"}
+{"_id": "sub:129", "categoria": "Grafos", "id_neps": 129, "n_exercicios": 3, "ordinal": null, "rotulo": "Árvore Geradora Mínima: Prim", "tipo": "assunto"}
+{"_id": "sub:130", "categoria": "Grafos", "id_neps": 130, "n_exercicios": 12, "ordinal": null, "rotulo": "Árvore Geradora Mínima: Kruskal", "tipo": "assunto"}
+{"_id": "sub:131", "categoria": "Grafos", "id_neps": 131, "n_exercicios": 21, "ordinal": null, "rotulo": "Algoritmo Flood-fill", "tipo": "assunto"}
+{"_id": "sub:132", "categoria": "Grafos", "id_neps": 132, "n_exercicios": 8, "ordinal": null, "rotulo": "Ordenação Topológica", "tipo": "assunto"}
+{"_id": "sub:133", "categoria": "Grafos", "id_neps": 133, "n_exercicios": 1, "ordinal": null, "rotulo": "Algoritmo Bellman-Ford", "tipo": "assunto"}
+{"_id": "sub:135", "categoria": "Grafos", "id_neps": 135, "n_exercicios": 2, "ordinal": null, "rotulo": "Rede de Fluxos: Mathing", "tipo": "assunto"}
+{"_id": "sub:136", "categoria": "Grafos", "id_neps": 136, "n_exercicios": 2, "ordinal": null, "rotulo": "Fluxo Máximo: Ford Fulkerson", "tipo": "assunto"}
+{"_id": "sub:137", "categoria": "Grafos", "id_neps": 137, "n_exercicios": 4, "ordinal": null, "rotulo": "Fluxo Máximo: Dinic", "tipo": "assunto"}
+{"_id": "sub:138", "categoria": "Grafos", "id_neps": 138, "n_exercicios": 5, "ordinal": null, "rotulo": "Custo Mínimo Fluxo Máximo", "tipo": "assunto"}
+{"_id": "sub:140", "categoria": "Grafos", "id_neps": 140, "n_exercicios": 1, "ordinal": null, "rotulo": "Maximum Weighted Bipartite Matching", "tipo": "assunto"}
+{"_id": "sub:142", "categoria": "Técnicas de Programação", "id_neps": 142, "n_exercicios": 99, "ordinal": null, "rotulo": "Lógica de Programação / Ad Hoc", "tipo": "assunto"}
+{"_id": "sub:143", "categoria": "Técnicas de Programação", "id_neps": 143, "n_exercicios": 10, "ordinal": null, "rotulo": "Subarray Contíguo de Soma Máxima", "tipo": "assunto"}
+{"_id": "sub:144", "categoria": "Grafos", "id_neps": 144, "n_exercicios": 10, "ordinal": null, "rotulo": "Menor Ancestral Comum", "tipo": "assunto"}
+{"_id": "sub:145", "categoria": "Estruturas de Dados", "id_neps": 145, "n_exercicios": 2, "ordinal": null, "rotulo": "Árvore de Indexação Binária 2D", "tipo": "assunto"}
+{"_id": "sub:146", "categoria": "Estruturas de Dados", "id_neps": 146, "n_exercicios": 1, "ordinal": null, "rotulo": "Árvore de Segmentos 2D", "tipo": "assunto"}
+{"_id": "sub:147", "categoria": "Matemática Computacional", "id_neps": 147, "n_exercicios": 32, "ordinal": null, "rotulo": "Geometria: Básica", "tipo": "assunto"}
+{"_id": "sub:148", "categoria": "Strings", "id_neps": 148, "n_exercicios": 74, "ordinal": null, "rotulo": "String: Simples", "tipo": "assunto"}
+{"_id": "sub:149", "categoria": "Técnicas de Programação", "id_neps": 149, "n_exercicios": 41, "ordinal": null, "rotulo": "Soma de Prefixos", "tipo": "assunto"}
+{"_id": "sub:150", "categoria": "Programação Básica", "id_neps": 150, "n_exercicios": 21, "ordinal": null, "rotulo": "Programação Orientada a Objetos", "tipo": "assunto"}
+{"_id": "sub:151", "categoria": "Grafos", "id_neps": 151, "n_exercicios": 3, "ordinal": null, "rotulo": "Diâmetro do Grafo", "tipo": "assunto"}
+{"_id": "sub:152", "categoria": "Grafos", "id_neps": 152, "n_exercicios": 2, "ordinal": null, "rotulo": "Centro do Grafo", "tipo": "assunto"}
+{"_id": "sub:153", "categoria": "Matemática Computacional", "id_neps": 153, "n_exercicios": 8, "ordinal": null, "rotulo": "Manipulação de Bits", "tipo": "assunto"}
+{"_id": "sub:154", "categoria": "Matemática Computacional", "id_neps": 154, "n_exercicios": 74, "ordinal": null, "rotulo": "Matemática Básica", "tipo": "assunto"}
+{"_id": "sub:156", "categoria": "Estruturas de Dados", "id_neps": 156, "n_exercicios": 12, "ordinal": null, "rotulo": "Par", "tipo": "assunto"}
+{"_id": "sub:158", "categoria": "Técnicas de Programação", "id_neps": 158, "n_exercicios": 45, "ordinal": null, "rotulo": "Programação Dinâmica: Outros", "tipo": "assunto"}
+{"_id": "sub:159", "categoria": "Técnicas de Programação", "id_neps": 159, "n_exercicios": 6, "ordinal": null, "rotulo": "Ordenação: Outros", "tipo": "assunto"}
+{"_id": "sub:163", "categoria": "Strings", "id_neps": 163, "n_exercicios": 17, "ordinal": null, "rotulo": "Substring Search: Simples", "tipo": "assunto"}
+{"_id": "sub:164", "categoria": "Inteligência Artificial", "id_neps": 164, "n_exercicios": 16, "ordinal": null, "rotulo": "Ciência de Dados", "tipo": "assunto"}
+{"_id": "sub:165", "categoria": "Inteligência Artificial", "id_neps": 165, "n_exercicios": 5, "ordinal": null, "rotulo": "Inteligência Artificial", "tipo": "assunto"}
+{"_id": "sub:166", "categoria": "Matemática Computacional", "id_neps": 166, "n_exercicios": 1, "ordinal": null, "rotulo": "Transformada Numérica de Fourier (NTT)", "tipo": "assunto"}
+{"_id": "sub:167", "categoria": "Técnicas de Programação", "id_neps": 167, "n_exercicios": 2, "ordinal": null, "rotulo": "SQL / Bancos de Dados", "tipo": "assunto"}
+{"_id": "sub:47", "categoria": "Programação Básica", "id_neps": 47, "n_exercicios": 28, "ordinal": null, "rotulo": "Entrada e Saída", "tipo": "assunto"}
+{"_id": "sub:48", "categoria": "Programação Básica", "id_neps": 48, "n_exercicios": 116, "ordinal": null, "rotulo": "Operações Básicas", "tipo": "assunto"}
+{"_id": "sub:49", "categoria": "Programação Básica", "id_neps": 49, "n_exercicios": 157, "ordinal": null, "rotulo": "Estruturas de Decisão", "tipo": "assunto"}
+{"_id": "sub:50", "categoria": "Programação Básica", "id_neps": 50, "n_exercicios": 121, "ordinal": null, "rotulo": "Estruturas de Repetição", "tipo": "assunto"}
+{"_id": "sub:51", "categoria": "Programação Básica", "id_neps": 51, "n_exercicios": 83, "ordinal": null, "rotulo": "Vetores", "tipo": "assunto"}
+{"_id": "sub:52", "categoria": "Programação Básica", "id_neps": 52, "n_exercicios": 38, "ordinal": null, "rotulo": "Matrizes", "tipo": "assunto"}
+{"_id": "sub:53", "categoria": "Programação Básica", "id_neps": 53, "n_exercicios": 32, "ordinal": null, "rotulo": "Strings", "tipo": "assunto"}
+{"_id": "sub:54", "categoria": "Programação Básica", "id_neps": 54, "n_exercicios": 10, "ordinal": null, "rotulo": "Funções", "tipo": "assunto"}
+{"_id": "sub:55", "categoria": "Técnicas de Programação", "id_neps": 55, "n_exercicios": 14, "ordinal": null, "rotulo": "Técnicas de Busca: Backtracking", "tipo": "assunto"}
+{"_id": "sub:56", "categoria": "Técnicas de Programação", "id_neps": 56, "n_exercicios": 47, "ordinal": null, "rotulo": "Técnicas de Busca: Busca Binária", "tipo": "assunto"}
+{"_id": "sub:58", "categoria": "Técnicas de Programação", "id_neps": 58, "n_exercicios": 5, "ordinal": null, "rotulo": "Técnicas de Busca: Meet in the middle", "tipo": "assunto"}
+{"_id": "sub:61", "categoria": "Técnicas de Programação", "id_neps": 61, "n_exercicios": 31, "ordinal": null, "rotulo": "Técnicas de Busca: Dois Ponteiros", "tipo": "assunto"}
+{"_id": "sub:62", "categoria": "Técnicas de Programação", "id_neps": 62, "n_exercicios": 8, "ordinal": null, "rotulo": "Técnicas de Busca: Divisão e Conquista", "tipo": "assunto"}
+{"_id": "sub:63", "categoria": "Técnicas de Programação", "id_neps": 63, "n_exercicios": 83, "ordinal": null, "rotulo": "Estratégia Gulosa", "tipo": "assunto"}
+{"_id": "sub:64", "categoria": "Técnicas de Programação", "id_neps": 64, "n_exercicios": 47, "ordinal": null, "rotulo": "Programação Dinâmica: Simples", "tipo": "assunto"}
+{"_id": "sub:65", "categoria": "Técnicas de Programação", "id_neps": 65, "n_exercicios": 1, "ordinal": null, "rotulo": "Programação Dinâmica: Maior Subsequência Comum", "tipo": "assunto"}
+{"_id": "sub:66", "categoria": "Técnicas de Programação", "id_neps": 66, "n_exercicios": 7, "ordinal": null, "rotulo": "Programação Dinâmica: Maior Subsequência Crescente", "tipo": "assunto"}
+{"_id": "sub:67", "categoria": "Técnicas de Programação", "id_neps": 67, "n_exercicios": 15, "ordinal": null, "rotulo": "Programação Dinâmica: Problema da Mochila", "tipo": "assunto"}
+{"_id": "sub:68", "categoria": "Técnicas de Programação", "id_neps": 68, "n_exercicios": 15, "ordinal": null, "rotulo": "Programação Dinâmica: Máscara de Bits", "tipo": "assunto"}
+{"_id": "sub:69", "categoria": "Técnicas de Programação", "id_neps": 69, "n_exercicios": 5, "ordinal": null, "rotulo": "Programação Dinâmica: Divisão e Conquistar", "tipo": "assunto"}
+{"_id": "sub:71", "categoria": "Técnicas de Programação", "id_neps": 71, "n_exercicios": 23, "ordinal": null, "rotulo": "Ordenação: Simples", "tipo": "assunto"}
+{"_id": "sub:72", "categoria": "Técnicas de Programação", "id_neps": 72, "n_exercicios": 4, "ordinal": null, "rotulo": "Ordenação: Quicksort", "tipo": "assunto"}
+{"_id": "sub:73", "categoria": "Técnicas de Programação", "id_neps": 73, "n_exercicios": 9, "ordinal": null, "rotulo": "Ordenação: Mergesort", "tipo": "assunto"}
+{"_id": "sub:74", "categoria": "Estruturas de Dados", "id_neps": 74, "n_exercicios": 19, "ordinal": null, "rotulo": "Vetor Dinâmico", "tipo": "assunto"}
+{"_id": "sub:75", "categoria": "Estruturas de Dados", "id_neps": 75, "n_exercicios": 8, "ordinal": null, "rotulo": "Fila", "tipo": "assunto"}
+{"_id": "sub:76", "categoria": "Estruturas de Dados", "id_neps": 76, "n_exercicios": 13, "ordinal": null, "rotulo": "Pilha", "tipo": "assunto"}
+{"_id": "sub:77", "categoria": "Estruturas de Dados", "id_neps": 77, "n_exercicios": 26, "ordinal": null, "rotulo": "Fila de Prioridade", "tipo": "assunto"}
+{"_id": "sub:78", "categoria": "Estruturas de Dados", "id_neps": 78, "n_exercicios": 20, "ordinal": null, "rotulo": "Conjunto", "tipo": "assunto"}
+{"_id": "sub:79", "categoria": "Estruturas de Dados", "id_neps": 79, "n_exercicios": 1, "ordinal": null, "rotulo": "Conjunto Ordenado", "tipo": "assunto"}
+{"_id": "sub:80", "categoria": "Estruturas de Dados", "id_neps": 80, "n_exercicios": 31, "ordinal": null, "rotulo": "Mapa", "tipo": "assunto"}
+{"_id": "sub:81", "categoria": "Estruturas de Dados", "id_neps": 81, "n_exercicios": 3, "ordinal": null, "rotulo": "Mapa não Ordenado", "tipo": "assunto"}
+{"_id": "sub:82", "categoria": "Estruturas de Dados", "id_neps": 82, "n_exercicios": 10, "ordinal": null, "rotulo": "Tabelas Hash", "tipo": "assunto"}
+{"_id": "sub:84", "categoria": "Estruturas de Dados", "id_neps": 84, "n_exercicios": 7, "ordinal": null, "rotulo": "Árvore Binária", "tipo": "assunto"}
+{"_id": "sub:85", "categoria": "Estruturas de Dados", "id_neps": 85, "n_exercicios": 2, "ordinal": null, "rotulo": "Heaps", "tipo": "assunto"}
+{"_id": "sub:86", "categoria": "Estruturas de Dados", "id_neps": 86, "n_exercicios": 3, "ordinal": null, "rotulo": "Trie", "tipo": "assunto"}
+{"_id": "sub:87", "categoria": "Estruturas de Dados", "id_neps": 87, "n_exercicios": 36, "ordinal": null, "rotulo": "Árvore de Segmentos", "tipo": "assunto"}
+{"_id": "sub:88", "categoria": "Estruturas de Dados", "id_neps": 88, "n_exercicios": 13, "ordinal": null, "rotulo": "Árvore de Indexação Binária", "tipo": "assunto"}
+{"_id": "sub:89", "categoria": "Estruturas de Dados", "id_neps": 89, "n_exercicios": 17, "ordinal": null, "rotulo": "Estrutura de Dados Disjoint", "tipo": "assunto"}
+{"_id": "sub:90", "categoria": "Estruturas de Dados", "id_neps": 90, "n_exercicios": 2, "ordinal": null, "rotulo": "Range Minimum Query (RMQ)", "tipo": "assunto"}
+{"_id": "sub:92", "categoria": "Estruturas de Dados", "id_neps": 92, "n_exercicios": 4, "ordinal": null, "rotulo": "Decomposição Heavy-Light", "tipo": "assunto"}
+{"_id": "sub:93", "categoria": "Estruturas de Dados", "id_neps": 93, "n_exercicios": 5, "ordinal": null, "rotulo": "Decomposição em Raíz", "tipo": "assunto"}
+{"_id": "sub:94", "categoria": "Estruturas de Dados", "id_neps": 94, "n_exercicios": 2, "ordinal": null, "rotulo": "Árvore Cartesiana", "tipo": "assunto"}
+{"_id": "sub:95", "categoria": "Matemática Computacional", "id_neps": 95, "n_exercicios": 7, "ordinal": null, "rotulo": "Máscara de Bits", "tipo": "assunto"}
+{"_id": "sub:96", "categoria": "Matemática Computacional", "id_neps": 96, "n_exercicios": 4, "ordinal": null, "rotulo": "Teoria dos Números: Totiente de Euler", "tipo": "assunto"}
+{"_id": "sub:98", "categoria": "Matemática Computacional", "id_neps": 98, "n_exercicios": 10, "ordinal": null, "rotulo": "Teoria dos Números: Testes de Primalidade", "tipo": "assunto"}
+{"_id": "sub:99", "categoria": "Matemática Computacional", "id_neps": 99, "n_exercicios": 17, "ordinal": null, "rotulo": "Teoria dos Números: Maior Divisor Comum", "tipo": "assunto"}

@@ -1,0 +1,4 @@
+# The tools compare these files byte by byte with published SHA-256 values,
+# so git must never change their line breaks.
+data/** -text
+results/** -text

@@ -1,0 +1,6 @@
+# Tested with Python 3.14.6, requests 2.34.2, beautifulsoup4 4.15.0 and
+# numpy 2.4.6. The re-collection was also tested with Python 3.12.3,
+# requests 2.31.0 and beautifulsoup4 4.12.3, with the same results.
+requests>=2.31
+beautifulsoup4>=4.12
+numpy

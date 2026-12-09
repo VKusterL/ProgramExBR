@@ -1,0 +1,44 @@
+cff-version: 1.2.0
+message: "If you use this benchmark, please cite it as below."
+type: dataset
+title: "ProgramExBR: a benchmark for classifying programming exercises in Brazilian Portuguese by topic and difficulty level"
+authors:
+  - given-names: Vinicius Kuster
+    family-names: Lodi
+    affiliation: Universidade Federal de Viçosa
+  - given-names: João Pedro M.
+    family-names: Sena
+    affiliation: Universidade de São Paulo
+  - given-names: Julio C. S.
+    family-names: Reis
+    affiliation: Universidade Federal de Viçosa
+repository-code: "https://github.com/VKusterL/ProgramExBR"
+url: "https://github.com/VKusterL/ProgramExBR"
+license:
+  - MIT
+  - CC-BY-NC-4.0
+date-released: 2026-12-09
+keywords:
+  - programming exercises
+  - Brazilian Portuguese
+  - large language models
+  - topic classification
+  - difficulty estimation
+  - benchmark
+references:
+  - type: conference-paper
+    title: "Building and Analyzing an Open Repository of Programming Exercises in Portuguese"
+    authors:
+      - given-names: Vinicius Kuster
+        family-names: Lodi
+      - given-names: João Pedro M.
+        family-names: Sena
+      - given-names: Julio C. S.
+        family-names: Reis
+    collection-title: "Anais Estendidos do XXXI Simpósio Brasileiro de Sistemas Multimídia e Web (WebMedia), Concurso de Trabalhos de Iniciação Científica (CTIC)"
+    publisher:
+      name: SBC
+    start: 45
+    end: 48
+    year: 2025
+    doi: 10.5753/webmedia_estendido.2025.16359

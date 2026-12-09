@@ -1,0 +1,7 @@
+# output of programexbr.hydrate and of the reanalysis (holds the platforms' texts)
+work/
+__pycache__/
+*.pyc
+.venv/
+venv/
+.DS_Store

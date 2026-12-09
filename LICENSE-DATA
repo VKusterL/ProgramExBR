@@ -1,0 +1,21 @@
+Data license
+
+The files in data/ and results/ are licensed under the Creative Commons
+Attribution-NonCommercial 4.0 International license (CC BY-NC 4.0). To view a
+copy of this license, visit https://creativecommons.org/licenses/by-nc/4.0/
+
+The license covers what the authors produced: the selection and organization
+of the records, the split into selection and test sets, the groups of copies,
+the hashes, the model answers and the revised labels. It does not cover
+material that belongs to others.
+
+- The exercises belong to Neps Academy, Pratique OBI, SPOJ Brasil and their
+  authors. Their texts are not included in this repository, and this license
+  grants no right over them. Whoever collects them with programexbr.hydrate is
+  responsible for following the terms of use of each platform.
+- The categories, topics and difficulty levels in data/taxonomy.jsonl and the
+  reference labels in data/exercises_metadata.jsonl come from Neps Academy,
+  which created them.
+
+The code in programexbr/ and scripts/ is licensed under the MIT license (see
+LICENSE).
