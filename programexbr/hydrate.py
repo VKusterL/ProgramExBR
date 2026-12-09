@@ -39,6 +39,7 @@ from pathlib import Path
 from urllib.parse import quote, urlsplit
 
 import requests
+from bs4 import BeautifulSoup
 
 from .common import (DATA, DATASET_DIR, TEXT_FIELDS, field_sha256, read_json,
                      read_jsonl, record_line, sha256_bytes, sha256_file)
@@ -46,7 +47,7 @@ from .parsers import neps as neps_parser
 from .parsers import obi as obi_parser
 from .parsers import spoj as spoj_parser
 
-TOOL = "ProgramExBR-hydrate/1.0"
+TOOL = "ProgramExBR-hydrate/1.1"
 REPO_URL = "https://github.com/VKusterL/ProgramExBR"
 WAYBACK = "https://web.archive.org/web/{ts}id_/{url}"
 CDX = "https://web.archive.org/cdx/search/cdx"
@@ -129,7 +130,8 @@ def decode_like_requests(data, apparent=False):
 
 
 # --------------------------------------------------------------------------
-# parsing: the collectors' own code, applied to the downloaded bytes
+# parsing: the collectors' own code, applied to each download as its
+# collector read it
 # --------------------------------------------------------------------------
 
 def parse_neps(data, meta, entry):
@@ -144,30 +146,36 @@ def parse_obi(data, meta, entry):
     return obi_parser.analisa_problema(html, info, 200)
 
 
-def browser_newlines(html):
-    """Line breaks as a browser keeps them in the page it builds.
+def browser_page(html):
+    """The page as a browser builds it, which is what the SPOJ collector read.
 
-    The SPOJ collector did not read the bytes sent by the server: it took each
-    page from Chromium, through page.content() in Playwright, and a browser
-    stores every CR LF pair and every remaining CR of a page as LF (HTML
-    Standard, "Preprocessing the input stream"). The copies
-    in the Internet Archive keep the server's bytes, with CR LF, so the tool
-    makes the same change before parsing. The Neps Academy and Pratique OBI
-    collectors read the server's bytes through the requests library, so their
-    sources are parsed as they are.
+    The SPOJ collector did not read the bytes sent by the server. It took each
+    page from Chromium, through page.content() in Playwright, which serializes
+    the document that the browser built from those bytes with the parsing
+    algorithm of the HTML Standard. html5lib implements the same algorithm.
+    Among other things, the algorithm stores every CR LF pair and every
+    remaining CR as LF, decodes character references written without their
+    final semicolon, such as &aacute, closes an open paragraph when another
+    paragraph or a heading starts, and opens again, inside the new element,
+    the formatting elements, such as <strong> and <code>, that were still open
+    in the closed paragraph. The copies in the Internet Archive keep the
+    server's bytes, so the tool builds the document with html5lib and gives
+    its serialization to the collector's code, as page.content() did. The
+    Neps Academy and Pratique OBI collectors read the server's bytes through
+    the requests library, so their sources are parsed as they are.
     """
-    return html.replace("\r\n", "\n").replace("\r", "\n")
+    return str(BeautifulSoup(html, "html5lib"))
 
 
 def parse_spoj(data, meta, entry):
-    html = browser_newlines(data.decode("utf-8", errors="replace"))
+    html = data.decode("utf-8", errors="replace")
     if spoj_parser.RE_DESAFIO.search(html[:20000]) and "probleminfo" not in html:
         raise ValueError("Cloudflare challenge page, not the problem")
     # The listing title used by the collector is a text field, so it is not
     # published. Without it, the collector's own fallback reads the page title.
     info = {"codigo": meta["spoj"]["codigo"], "url": meta["canonical_url"],
             "titulo_lista": ""}
-    return spoj_parser.analisa_problema(html, info)
+    return spoj_parser.analisa_problema(browser_page(html), info)
 
 
 PARSERS = {"neps": parse_neps, "obi": parse_obi, "spoj": parse_spoj}
@@ -348,7 +356,13 @@ def main(argv=None):
     layouts = release["exercises.jsonl"]["layouts"]
 
     platforms = set(args.platforms.split(","))
-    chosen = [e for e in manifest if e["plataforma"] in platforms]
+    if "spoj" in platforms:
+        try:
+            import html5lib  # noqa: F401  (browser_page builds SPOJ pages with it)
+        except ImportError:
+            ap.error("SPOJ Brasil pages are read with html5lib, which "
+                     "pip install -r requirements.txt installs")
+    chosen =[e for e in manifest if e["plataforma"] in platforms]
     if args.ids:
         wanted = {line.strip() for line in open(args.ids, encoding="utf-8") if line.strip()}
         chosen = [e for e in chosen if e["_id"] in wanted]

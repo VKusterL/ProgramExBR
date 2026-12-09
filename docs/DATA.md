@@ -57,7 +57,7 @@ One line per exercise, in the same order.
 | `fields_sha256` | SHA-256 of each text field, as described in the README |
 | `line_sha256` | SHA-256 of the full record line, without its line break |
 | `sample_ids` | Neps Academy only: the ids of the test cases at collection time, in order |
-| `archive_timestamp` | SPOJ Brasil only, for 506 exercises: the timestamp of the Internet Archive copy that matched every hash on December 9th, 2026, which the tool reads first |
+| `archive_timestamp` | SPOJ Brasil only, for 513 exercises: the timestamp of the Internet Archive copy that matched every hash on December 9th, 2026, which the tool reads first |
 
 ## `data/release_files.json`
 

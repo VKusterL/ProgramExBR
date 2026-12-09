@@ -97,7 +97,7 @@ from a browser and named after the problem code (for example `ACIDO.html`).
 With `--spoj-live`, it also tries `br.spoj.com` itself, stops trying at the
 first Cloudflare check and never tries to pass it. In the Internet Archive, the
 tool reads first the copy named in the manifest (`archive_timestamp`), which for
-506 exercises of SPOJ Brasil is the copy that matched the hashes on December
+513 exercises of SPOJ Brasil is the copy that matched the hashes on December
 9th, 2026. It then reads the copy nearest to the collection date and, if no copy
 has matched yet, up to six other copies from the index of the archive, nearest
 to the collection date first. The index lists consecutive captures with the same
@@ -107,9 +107,16 @@ content only once.
 code that built the dataset. The modules in `programexbr/parsers/` were
 extracted from the collectors without changes, and each one names its source
 file and the SHA-256 of that file. The SPOJ Brasil collector read each page
-through the Chromium browser, which keeps every line break of a page as LF, so
-the tool turns the CR LF line breaks of the archived copies into LF before
-parsing them.
+through the Chromium browser, which builds the page from the server's bytes
+with the parsing algorithm of the HTML Standard, and the collector's code then
+read the page that the browser had built. The tool therefore builds each
+archived copy with html5lib, which implements the same algorithm, before the
+collector's code reads it. The algorithm turns CR LF line breaks into LF,
+decodes character references written without their final semicolon, closes an
+open paragraph when another paragraph or a heading starts, and opens again the
+formatting elements that were open in the closed paragraph. With `html.parser`
+alone, even after turning CR LF into LF, 7 of the 515 exercises differ in one
+field each.
 
 **Verification.** Seven fields of each record hold texts: `titulo`,
 `statement_md`, `input_spec`, `output_spec`, `constraints`, `secoes_extras` and
@@ -148,7 +155,11 @@ The figures below come from runs on December 9th, 2026.
   to `web.archive.org`. All 50 exercises of Pratique OBI matched their hashes on
   the live site, and 90 of the 100 of Neps Academy matched through the API,
   because the platform had edited the other 10 (see Limitations). For SPOJ
-  Brasil, 506 of the 515 matched a copy in the Internet Archive.
+  Brasil, 513 of the 515 matched a copy in the Internet Archive. This count
+  comes from reading again, with the current tool, the copies downloaded in
+  that run. The run itself, made with version 1.0 of the tool, which read these
+  copies without html5lib, matched 506, and every copy that matched then still
+  matches.
 
 ## Running the models again
 
@@ -190,16 +201,9 @@ through their APIs.
   value stayed the same.
 - **SPOJ Brasil.** These texts depend on the copies kept by the Internet
   Archive, or on pages saved from a browser. On December 9th, 2026, the archive
-  kept no copy of `BOLICH09`, and for 8 other exercises no copy matched every
-  field. In 7 of the 8, a single field differs: the heading `Restrições` or
-  `Saída` at the start of a section appears in only one of the two versions
-  (4 exercises), spaces or a line break differ (2), or, in `LOTOFACI`, the
-  archived page writes the title as `Lotof&aacutecil`. A browser reads this
-  reference, which lacks its final semicolon, as `á`, while `html.parser` keeps
-  it as written, so the title parsed from the copy differs from the collected
-  `Lotofácil`. In
-  `TABULE12`, the copy with the fewest differences, from August 2020, differs in
-  four fields.
+  kept no copy of `BOLICH09`, and no copy of `TABULE12` matched every field.
+  The copy of `TABULE12` with the fewest differences, from August 2020, differs
+  in four fields.
 
 ## Citation
 
