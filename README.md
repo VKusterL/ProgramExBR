@@ -8,6 +8,8 @@ difficulty levels it assigns to 1,809, and the 59,537 answers of the eight LLMs
 evaluated in the article *Classifying Programming Exercises by Topic and
 Difficulty Level in Brazilian Portuguese with Large Language Models: A
 Benchmark*, by Vinicius Kuster Lodi, João Pedro M. Sena and Julio C. S. Reis.
+The article has been submitted to the Revista Eletrônica de Iniciação Científica
+em Computação (REIC).
 
 The texts of the exercises are not in this repository, because they belong to
 the platforms and to their authors, and none of the three platforms grants a
@@ -207,9 +209,9 @@ through their APIs.
 
 ## Citation
 
-If you use the benchmark, please cite the article. The metadata in
-[`CITATION.cff`](CITATION.cff) can be used until it is published. The earlier
-version of the dataset is described in:
+Since the article has not been published yet, please cite this repository with
+the metadata in [`CITATION.cff`](CITATION.cff), which GitHub also shows under
+"Cite this repository". The earlier version of the dataset is described in:
 
 > Lodi, V. K., Sena, J. P. M., and Reis, J. C. S. (2025). Building and Analyzing
 > an Open Repository of Programming Exercises in Portuguese. In *Anais
