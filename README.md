@@ -38,7 +38,7 @@ results that do not depend on the texts are still reproduced exactly.
 ## Reproducing the article
 
 The steps below were tested with Python 3.14.6 and need access to the
-internet. The re-collection was also tested with Python 3.12.3.
+internet. The re-collection was also tested with Python 3.12.
 
 ```bash
 git clone https://github.com/VKusterL/ProgramExBR.git
